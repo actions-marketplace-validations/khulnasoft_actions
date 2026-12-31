@@ -1,4 +1,4 @@
-fastapi[standard]==0.165.0
+fastapi[standard]==0.169.1
 httpx==0.28.1
 pydantic-settings==2.16.3
 pyjwt[crypto]==2.15.1
